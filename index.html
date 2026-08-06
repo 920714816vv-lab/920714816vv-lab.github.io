@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Your Name — Lighting Artist</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #111;
+      color: #f5f5f5;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      padding: 8%;
+      background:
+        linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.85)),
+        radial-gradient(circle at top right, #34495e, #111 60%);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(48px, 8vw, 110px);
+      line-height: 1;
+    }
+
+    header p {
+      max-width: 650px;
+      font-size: 20px;
+      color: #ccc;
+    }
+
+    nav {
+      position: absolute;
+      top: 30px;
+      right: 8%;
+    }
+
+    nav a {
+      margin-left: 24px;
+      color: white;
+      text-decoration: none;
+    }
+
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 90px 30px;
+    }
+
+    h2 {
+      font-size: 40px;
+      margin-bottom: 35px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .project {
+      background: #1b1b1b;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .project-cover {
+      height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #263849, #6d4c41);
+      font-size: 24px;
+      letter-spacing: 3px;
+    }
+
+    .project-info {
+      padding: 24px;
+    }
+
+    .project-info h3 {
+      margin-top: 0;
+    }
+
+    .project-info p {
+      color: #aaa;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 22px;
+      border: 1px solid white;
+      border-radius: 30px;
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 50px 30px;
+      text-align: center;
+      color: #888;
+      border-top: 1px solid #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <div>
+      <p>LIGHTING ARTIST · UNREAL ENGINE 5</p>
+
+      <h1>司薇涵</h1>
+
+      <p>
+        Lighting artist specialising in real-time lighting,
+        environmental storytelling and cinematic composition.
+      </p>
+
+      <a class="button" href="#projects">View Projects</a>
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Selected Projects</h2>
+
+    <div class="projects">
+
+      <article class="project">
+        <div class="project-cover">PROJECT 01</div>
+
+        <div class="project-info">
+          <h3>Project Name</h3>
+          <p>
+            Unreal Engine 5 · Environment Lighting · Personal Project
+          </p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-cover">PROJECT 02</div>
+
+        <div class="project-info">
+          <h3>Poet's Weather Station</h3>
+          <p>
+            Unreal Engine 5 · Atmosphere · Visual Storytelling
+          </p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-cover">PROJECT 03</div>
+
+        <div class="project-info">
+          <h3>Lighting Studies</h3>
+          <p>
+            Mood Variations · Colour · Composition
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+
+    <p>
+      I am a lighting artist with a background in architectural
+      lighting and environmental design. My work focuses on
+      real-time lighting, visual storytelling and technical
+      implementation in Unreal Engine 5.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+
+    <p>Email: 920714816@qq.com</p>
+
+    <a class="button" href="mailto:your-email@example.com">
+      Email Me
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Your Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
